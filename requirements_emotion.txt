@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-huggingface
+python-dotenv
+opencv-python-headless
+pillow
+numpy
+deepface
+tensorflow
+tf-keras
